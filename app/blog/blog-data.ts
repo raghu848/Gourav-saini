@@ -424,9 +424,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 'robotic-knee-replacement-benefits',
-    seoTitle: 'Robotic Knee Replacement Benefits',
-    title: 'Robotic Knee Replacement: How It Works and Its Benefits',
-    excerpt: 'See how robotic-assisted knee replacement improves implant placement accuracy and what it means for patients.',
+    seoTitle: 'Robotic Knee Replacement in Mohali',
+    title: 'Robotic Knee Replacement Surgery in Mohali: How It Works and Its Benefits',
+    excerpt: 'See how robotic knee replacement surgery in Mohali improves implant placement accuracy and what it means for patients.',
     category: 'Surgery',
     readTime: '5 min read',
     publishDate: '2026-10-22',
@@ -547,9 +547,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 'knee-arthritis-treatment-options',
-    seoTitle: 'Knee Arthritis Treatment Options',
-    title: 'Knee Arthritis: Treatment Options From Medicine to Replacement',
-    excerpt: 'An overview of non-surgical and surgical treatments for knee arthritis, and how doctors decide what to recommend.',
+    seoTitle: 'Arthritis Knee Treatment in Mohali',
+    title: 'Arthritis Knee Treatment: Options From Medicine to Replacement',
+    excerpt: 'An overview of non-surgical and surgical arthritis knee treatment, and how an orthopedic doctor in Mohali decides what to recommend.',
     category: 'Arthritis',
     readTime: '7 min read',
     publishDate: '2026-10-25',
@@ -1048,6 +1048,265 @@ export const blogPosts: BlogPost[] = [
         </div>
 
         <p>If you are in a high-risk group or have broken a bone after a minor fall, ask your orthopedic doctor about a bone health check.</p>
+      </div>
+    `
+  },
+  {
+    id: 'choose-best-orthopedic-surgeon-mohali',
+    seoTitle: 'Best Orthopedic Surgeon in Mohali: Guide',
+    title: 'How to Choose the Best Orthopedic Surgeon in Mohali and Chandigarh',
+    excerpt: 'Looking for a top orthopedic doctor in Mohali or Chandigarh? Use this checklist on experience, specialisation, hospital facilities and patient reviews.',
+    category: 'Education',
+    readTime: '5 min read',
+    publishDate: '2026-12-04',
+    image: '/images/blog/choose-best-orthopedic-surgeon-mohali.webp',
+    author: 'Dr. Gaurav Saini',
+    imageWidth: 640,
+    imageHeight: 419,
+    content: `
+      <div class="prose max-w-none">
+        <p>Searching for the best orthopedic doctor in Chandigarh or Mohali brings up many names. The right choice depends on your problem, so it helps to know what to look for before you book.</p>
+
+        <h2>What to Check</h2>
+
+        <ul>
+          <li><strong>Qualifications and experience:</strong> Look for recognised orthopedic training and regular experience with your condition.</li>
+          <li><strong>Specialisation:</strong> Joint replacement, arthroscopy, spine and trauma each need focused skills.</li>
+          <li><strong>Hospital facilities:</strong> Intensive care, imaging, physiotherapy and modern operation theatres matter, especially for surgery.</li>
+          <li><strong>Clear explanation:</strong> A good surgeon explains non-surgical options, risks and expected recovery.</li>
+          <li><strong>Follow-up care:</strong> Ask how rehabilitation and review visits are managed.</li>
+        </ul>
+
+        <h2>How to Read Orthopaedic Surgeon Patient Reviews</h2>
+
+        <p>Read several reviews, not just one. Look for repeated comments about communication, waiting time and follow-up. Reviews cannot judge medical skill alone, so use them along with a consultation.</p>
+
+        <h2>Questions to Ask at Your First Visit</h2>
+
+        <ol>
+          <li>What is causing my pain?</li>
+          <li>Can it be treated without surgery?</li>
+          <li>If surgery is needed, which procedure and why?</li>
+          <li>What are the risks and the likely recovery time?</li>
+          <li>What will the total cost include?</li>
+        </ol>
+
+        <h2>About Dr. Gaurav Saini</h2>
+
+        <p>Dr. Gaurav Saini is a Senior Consultant Orthopaedic and Robotic Joint Replacement Surgeon with nearly 20 years of experience, practising at Max Super Speciality Hospital, Mohali. See <a href="/testimonials/" class="text-blue-600 underline">patient testimonials</a> and <a href="/services/" class="text-blue-600 underline">orthopedic services</a>.</p>
+
+
+        <div class="bg-blue-50 p-6 rounded-lg my-8 border-l-4 border-blue-600">
+          <h3 class="text-blue-900 mt-0">Book an Orthopedic Appointment</h3>
+          <p>Dr. Gaurav Saini consults at Max Super Speciality Hospital, Mohali. <a href="/book-appointment/" class="text-blue-600 underline">Book an appointment online</a> or call +91 98767 77393.</p>
+        </div>
+      </div>
+    `
+  },
+  {
+    id: 'orthopedic-doctor-near-me-mohali-kharar',
+    seoTitle: 'Orthopedic Doctor Near Mohali & Kharar',
+    title: 'Orthopedic Doctor Near Me: Care for Patients in Mohali and Kharar',
+    excerpt: 'Need an orthopedic doctor near Mohali or Kharar? Know which symptoms need a visit, what to bring and how to book your appointment.',
+    category: 'Education',
+    readTime: '4 min read',
+    publishDate: '2026-12-04',
+    image: '/images/blog/orthopedic-doctor-near-me-mohali-kharar.webp',
+    author: 'Dr. Gaurav Saini',
+    imageWidth: 640,
+    imageHeight: 419,
+    content: `
+      <div class="prose max-w-none">
+        <p>When knee, back or shoulder pain starts limiting daily life, most people search for an orthopedic doctor near me. Patients from Mohali, Kharar, Chandigarh and nearby areas can consult Dr. Gaurav Saini at Max Super Speciality Hospital, Mohali.</p>
+
+        <h2>When to See an Orthopedic Doctor</h2>
+
+        <ul>
+          <li><strong>Joint pain:</strong> Pain in the knee, hip or shoulder lasting more than a few weeks.</li>
+          <li><strong>Injury:</strong> A fall, twist or sports injury with swelling or difficulty moving.</li>
+          <li><strong>Back or neck pain:</strong> Especially with numbness or pain spreading to an arm or leg.</li>
+          <li><strong>Stiffness or deformity:</strong> Trouble walking, climbing stairs or dressing.</li>
+        </ul>
+
+
+        <div class="bg-red-50 p-6 rounded-lg my-8 border-l-4 border-red-600">
+          <h3 class="text-red-900 mt-0">Go to Emergency Care Immediately If</h3>
+          <p>There is an open wound over a bone, a visibly bent limb, you cannot bear weight after a fall, or you lose bladder or bowel control with back pain.</p>
+        </div>
+
+        <h2>How to Book an Orthopedic Appointment</h2>
+
+        <ol>
+          <li>Use the <a href="/book-appointment/" class="text-blue-600 underline">online booking page</a> or call +91 98767 77393.</li>
+          <li>Bring old X-rays, MRI scans, reports and prescriptions.</li>
+          <li>List your current medicines and illnesses such as diabetes or blood pressure.</li>
+          <li>Write down your questions before the visit.</li>
+        </ol>
+
+        <p>You can find directions and contact details on our <a href="/contact/" class="text-blue-600 underline">contact page</a>.</p>
+
+
+        <div class="bg-blue-50 p-6 rounded-lg my-8 border-l-4 border-blue-600">
+          <h3 class="text-blue-900 mt-0">Book an Orthopedic Appointment</h3>
+          <p>Dr. Gaurav Saini consults at Max Super Speciality Hospital, Mohali. <a href="/book-appointment/" class="text-blue-600 underline">Book an appointment online</a> or call +91 98767 77393.</p>
+        </div>
+      </div>
+    `
+  },
+  {
+    id: 'knee-replacement-surgeon-mohali',
+    seoTitle: 'Knee Replacement Surgeon in Mohali',
+    title: 'Knee Replacement Surgeon in Mohali and Chandigarh: When to Consult a Knee Specialist',
+    excerpt: 'Find out when to see an orthopedic knee specialist, how a knee replacement is planned and what to ask your surgeon in Mohali or Chandigarh.',
+    category: 'Knee Care',
+    readTime: '5 min read',
+    publishDate: '2026-12-04',
+    image: '/images/blog/knee-replacement-surgeon-mohali.webp',
+    author: 'Dr. Gaurav Saini',
+    imageWidth: 640,
+    imageHeight: 419,
+    content: `
+      <div class="prose max-w-none">
+        <p>An orthopedic surgeon who specialises in the knee can tell you whether your pain needs medicines, physiotherapy, an injection or surgery. Replacement is usually considered only when other treatments no longer help.</p>
+
+        <h2>Signs You Should Consult a Knee Specialist</h2>
+
+        <ul>
+          <li><strong>Night pain:</strong> Pain that disturbs your sleep.</li>
+          <li><strong>Short walking distance:</strong> You stop after a few minutes because of pain.</li>
+          <li><strong>Deformity:</strong> Increasing bow legs or knock knees.</li>
+          <li><strong>Failed treatment:</strong> Medicines and physiotherapy no longer give relief.</li>
+        </ul>
+
+        <h2>What Happens at the Consultation</h2>
+
+        <ol>
+          <li>Discussion of your symptoms and medical history.</li>
+          <li>Examination of movement, stability and alignment.</li>
+          <li>Standing X-rays of the knee.</li>
+          <li>A plan covering non-surgical and surgical options.</li>
+        </ol>
+
+        <h2>Surgical Options</h2>
+
+        <p>Depending on the damage, options include partial, total and robotic-assisted knee replacement. Read more about <a href="/services/knee-replacement-surgery/" class="text-blue-600 underline">knee replacement surgery</a> and <a href="/blog/partial-vs-total-knee-replacement/" class="text-blue-600 underline">partial versus total replacement</a>.</p>
+
+        <h2>Choosing a Knee Replacement Surgeon</h2>
+
+        <p>Ask about the surgeon experience with your type of problem, infection prevention at the hospital, implant choice, pain control and the physiotherapy plan after discharge.</p>
+
+
+        <div class="bg-blue-50 p-6 rounded-lg my-8 border-l-4 border-blue-600">
+          <h3 class="text-blue-900 mt-0">Book an Orthopedic Appointment</h3>
+          <p>Dr. Gaurav Saini consults at Max Super Speciality Hospital, Mohali. <a href="/book-appointment/" class="text-blue-600 underline">Book an appointment online</a> or call +91 98767 77393.</p>
+        </div>
+      </div>
+    `
+  },
+  {
+    id: 'sports-injury-treatment-mohali',
+    seoTitle: 'Sports Injury Treatment in Mohali',
+    title: 'Sports Injury Treatment in Mohali: From First Aid to Arthroscopic Knee Surgery',
+    excerpt: 'Ligament tears, meniscus injuries and sprains: learn how sports injuries are treated in Mohali and when arthroscopic knee surgery helps.',
+    category: 'Sports Medicine',
+    readTime: '5 min read',
+    publishDate: '2026-12-04',
+    image: '/images/blog/sports-injury-treatment-mohali.webp',
+    author: 'Dr. Gaurav Saini',
+    imageWidth: 640,
+    imageHeight: 419,
+    content: `
+      <div class="prose max-w-none">
+        <p>Sports injuries range from simple sprains to ligament and cartilage tears. Early assessment helps you recover properly and lowers the risk of repeat injury.</p>
+
+        <h2>Common Sports Injuries</h2>
+
+        <ul>
+          <li><strong>Ligament injuries:</strong> Including ACL and MCL tears of the knee.</li>
+          <li><strong>Meniscus tears:</strong> Pain, catching or locking of the knee.</li>
+          <li><strong>Shoulder dislocation:</strong> Common in contact and throwing sports.</li>
+          <li><strong>Ankle sprains:</strong> Swelling and pain after a twist.</li>
+        </ul>
+
+        <h2>First Aid</h2>
+
+        <p>Stop playing, rest the part, apply ice for 15-20 minutes, use a gentle compression bandage and keep it raised.</p>
+
+        <h2>What Is Arthroscopic Knee Surgery?</h2>
+
+        <p>Arthroscopy is keyhole surgery. A small camera and fine instruments are passed through tiny cuts to treat problems such as meniscus tears, ACL reconstruction or loose fragments.</p>
+
+        <ul>
+          <li><strong>Small cuts:</strong> Less soft tissue damage than open surgery.</li>
+          <li><strong>Shorter stay:</strong> Many patients go home the same or next day.</li>
+          <li><strong>Rehabilitation:</strong> Recovery still depends on a structured physiotherapy plan.</li>
+        </ul>
+
+        <p>Learn more about <a href="/services/sports-injury-arthroscopy/" class="text-blue-600 underline">sports injury and arthroscopy care</a> or read about <a href="/blog/acl-injury-surgery-recovery/" class="text-blue-600 underline">ACL injury recovery</a>.</p>
+
+
+        <div class="bg-blue-50 p-6 rounded-lg my-8 border-l-4 border-blue-600">
+          <h3 class="text-blue-900 mt-0">Book an Orthopedic Appointment</h3>
+          <p>Dr. Gaurav Saini consults at Max Super Speciality Hospital, Mohali. <a href="/book-appointment/" class="text-blue-600 underline">Book an appointment online</a> or call +91 98767 77393.</p>
+        </div>
+      </div>
+    `
+  },
+  {
+    id: 'bone-fracture-specialist-mohali',
+    seoTitle: 'Bone Fracture Specialist Near Mohali',
+    title: 'Fracture Doctor Near Me: When to See a Bone Fracture Specialist in Mohali',
+    excerpt: 'Know the signs of a broken bone, the first aid steps and how a bone fracture specialist treats fractures with plaster or surgery.',
+    category: 'Education',
+    readTime: '5 min read',
+    publishDate: '2026-12-04',
+    image: '/images/blog/bone-fracture-specialist-mohali.webp',
+    author: 'Dr. Gaurav Saini',
+    imageWidth: 640,
+    imageHeight: 419,
+    content: `
+      <div class="prose max-w-none">
+        <p>A fracture is a break or crack in a bone. If you are searching for a fracture doctor near you after a fall or accident, prompt and correct treatment is important for proper healing.</p>
+
+        <h2>Signs of a Fracture</h2>
+
+        <ul>
+          <li><strong>Pain:</strong> Sharp pain that worsens on movement or pressure.</li>
+          <li><strong>Swelling and bruising:</strong> Often appearing quickly.</li>
+          <li><strong>Deformity:</strong> The limb looks bent or shortened.</li>
+          <li><strong>Loss of function:</strong> You cannot move the part or bear weight.</li>
+        </ul>
+
+        <h2>First Aid</h2>
+
+        <ol>
+          <li>Keep the injured part still and support it.</li>
+          <li>Do not try to push the bone back or massage it.</li>
+          <li>Cover any wound with a clean cloth.</li>
+          <li>Apply ice wrapped in cloth and get to hospital.</li>
+        </ol>
+
+
+        <div class="bg-red-50 p-6 rounded-lg my-8 border-l-4 border-red-600">
+          <h3 class="text-red-900 mt-0">Call an Ambulance If</h3>
+          <p>There is heavy bleeding, a bone through the skin, a head, neck or back injury, or numbness or a pale cold limb.</p>
+        </div>
+
+        <h2>How Fractures Are Treated</h2>
+
+        <ul>
+          <li><strong>Plaster or brace:</strong> For stable fractures in good position.</li>
+          <li><strong>Reduction:</strong> Realigning the bone before holding it.</li>
+          <li><strong>Surgery:</strong> Plates, screws, rods or replacement for unstable or joint fractures.</li>
+        </ul>
+
+        <p>See our <a href="/services/fracture-trauma-care/" class="text-blue-600 underline">fracture and trauma care</a> page for more detail.</p>
+
+
+        <div class="bg-blue-50 p-6 rounded-lg my-8 border-l-4 border-blue-600">
+          <h3 class="text-blue-900 mt-0">Book an Orthopedic Appointment</h3>
+          <p>Dr. Gaurav Saini consults at Max Super Speciality Hospital, Mohali. <a href="/book-appointment/" class="text-blue-600 underline">Book an appointment online</a> or call +91 98767 77393.</p>
+        </div>
       </div>
     `
   }
