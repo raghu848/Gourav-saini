@@ -784,5 +784,271 @@ export const blogPosts: BlogPost[] = [
         <p>Arthritis is manageable with the right plan. If winter symptoms are getting worse each year, a specialist review can help you find the right treatment.</p>
       </div>
     `
+  },
+  {
+    id: 'back-pain-slip-disc-treatment',
+    seoTitle: 'Back Pain and Slip Disc Treatment',
+    title: 'Back Pain and Slip Disc: Causes, Treatment and When Surgery Is Needed',
+    excerpt: 'Most back pain and slip disc problems settle without an operation. Learn the causes, the treatment steps and the warning signs that need urgent care.',
+    category: 'Education',
+    readTime: '6 min read',
+    publishDate: '2026-11-30',
+    image: '/images/blog/back-pain-slip-disc-treatment.webp',
+    author: 'Dr. Gaurav Saini',
+    imageWidth: 640,
+    imageHeight: 419,
+    content: `
+      <div class="prose max-w-none">
+        <p>Back pain is one of the most common reasons people visit an orthopedic doctor. A slip disc, also called a disc prolapse or herniation, happens when the soft centre of a spinal disc pushes out and irritates a nearby nerve.</p>
+
+        <h2>Common Symptoms</h2>
+
+        <ul>
+          <li><strong>Lower back pain:</strong> Often worse on bending, sitting for long periods, coughing or sneezing.</li>
+          <li><strong>Sciatica:</strong> Pain that travels from the buttock down the leg.</li>
+          <li><strong>Numbness or tingling:</strong> In the leg or foot, following the path of the affected nerve.</li>
+          <li><strong>Weakness:</strong> Difficulty lifting the foot or standing on the toes.</li>
+        </ul>
+
+        <h2>Why It Happens</h2>
+
+        <p>Age-related wear of the discs, lifting heavy objects with a bent back, long hours of sitting, excess body weight, smoking and weak core muscles all raise the risk.</p>
+
+        <h2>Treatment Without Surgery</h2>
+
+        <ol>
+          <li>Stay gently active. Long bed rest usually slows recovery.</li>
+          <li>Take pain medicines only as advised by your doctor.</li>
+          <li>Follow a physiotherapy programme to strengthen the core and back.</li>
+          <li>Correct your sitting posture and take a short break every 30-45 minutes.</li>
+          <li>Injections may be considered if leg pain persists.</li>
+        </ol>
+
+        <h2>When Is Surgery Considered?</h2>
+
+        <p>Surgery may be advised when severe leg pain does not improve after several weeks of proper treatment, or when nerve weakness is getting worse. Procedures such as microdiscectomy remove the part of the disc pressing on the nerve.</p>
+
+
+        <div class="bg-red-50 p-6 rounded-lg my-8 border-l-4 border-red-600">
+          <h3 class="text-red-900 mt-0">Seek Emergency Care If You Have</h3>
+          <p>New loss of bladder or bowel control, numbness around the groin or buttocks, or rapidly worsening weakness in the legs.</p>
+        </div>
+
+        <p>An examination, and an MRI scan when needed, can show the cause of your pain and the right treatment for it.</p>
+      </div>
+    `
+  },
+  {
+    id: 'acl-injury-surgery-recovery',
+    seoTitle: 'ACL Injury: Surgery and Recovery',
+    title: 'ACL Injury: Symptoms, Surgery and Return to Sport',
+    excerpt: 'A torn ACL is a common sports injury. Understand the symptoms, when reconstruction is needed and what the road back to sport looks like.',
+    category: 'Sports Medicine',
+    readTime: '6 min read',
+    publishDate: '2026-12-01',
+    image: '/images/blog/acl-injury-surgery-recovery.webp',
+    author: 'Dr. Gaurav Saini',
+    imageWidth: 640,
+    imageHeight: 419,
+    content: `
+      <div class="prose max-w-none">
+        <p>The anterior cruciate ligament (ACL) keeps the knee stable during twisting and sudden changes of direction. It is often injured in football, cricket, badminton, kabaddi and road accidents.</p>
+
+        <h2>Signs of an ACL Tear</h2>
+
+        <ul>
+          <li><strong>A pop:</strong> Many people hear or feel a pop at the moment of injury.</li>
+          <li><strong>Rapid swelling:</strong> The knee usually swells within a few hours.</li>
+          <li><strong>Instability:</strong> A feeling that the knee is giving way.</li>
+          <li><strong>Pain and limited movement:</strong> Difficulty continuing to play or walking normally.</li>
+        </ul>
+
+        <h2>First Aid</h2>
+
+        <p>Stop playing, rest the knee, apply ice for 15-20 minutes, use a compression bandage and keep the leg raised. Get the knee examined soon.</p>
+
+        <h2>Does Every Tear Need Surgery?</h2>
+
+        <p>No. Some people with low physical demands and a stable knee do well with physiotherapy. Arthroscopic ACL reconstruction is usually advised for active people, athletes, a knee that keeps giving way, or an injury combined with a meniscus tear.</p>
+
+        <h2>Recovery After ACL Reconstruction</h2>
+
+        <ul>
+          <li><strong>Weeks 0-6:</strong> Control swelling, regain full straightening and walk without support.</li>
+          <li><strong>Weeks 6-12:</strong> Build strength with cycling and closed-chain exercises.</li>
+          <li><strong>Months 3-6:</strong> Begin jogging and balance training when cleared.</li>
+          <li><strong>Months 9-12:</strong> Return to pivoting sports after passing strength and movement tests.</li>
+        </ul>
+
+
+        <div class="bg-blue-50 p-6 rounded-lg my-8 border-l-4 border-blue-600">
+          <h3 class="text-blue-900 mt-0">Expert Tip</h3>
+          <p class="mb-0 text-blue-800 italic">"Returning to sport should depend on strength and control, not only on the calendar." — Dr. Gaurav Saini</p>
+        </div>
+
+        <p>Rushing back raises the risk of a second injury. A structured rehabilitation plan is as important as the operation itself.</p>
+      </div>
+    `
+  },
+  {
+    id: 'frozen-shoulder-exercises-treatment',
+    seoTitle: 'Frozen Shoulder Exercises and Treatment',
+    title: 'Frozen Shoulder: Stages, Exercises and Treatment',
+    excerpt: 'Struggling to lift your arm or reach behind your back? Learn the three stages of frozen shoulder, safe exercises and treatment options.',
+    category: 'Exercise',
+    readTime: '5 min read',
+    publishDate: '2026-12-02',
+    image: '/images/blog/frozen-shoulder-exercises-treatment.webp',
+    author: 'Dr. Gaurav Saini',
+    imageWidth: 640,
+    imageHeight: 419,
+    content: `
+      <div class="prose max-w-none">
+        <p>Frozen shoulder (adhesive capsulitis) causes pain and stiffness as the capsule around the shoulder joint thickens and tightens. It is more common between 40 and 60 years of age, and in people with diabetes or thyroid disease.</p>
+
+        <h2>The Three Stages</h2>
+
+        <ul>
+          <li><strong>Freezing:</strong> Pain increases, often at night, and movement starts to reduce.</li>
+          <li><strong>Frozen:</strong> Pain may ease but stiffness is marked.</li>
+          <li><strong>Thawing:</strong> Movement slowly returns. The whole process can take one to three years without treatment.</li>
+        </ul>
+
+        <h2>Gentle Exercises</h2>
+
+        <ol>
+          <li><strong>Pendulum swings:</strong> Lean on a table and let the affected arm swing in small circles.</li>
+          <li><strong>Wall climb:</strong> Walk your fingers up a wall as high as is comfortable, then slowly down.</li>
+          <li><strong>Towel stretch:</strong> Hold a towel behind your back and use the good arm to gently pull the other upward.</li>
+          <li><strong>Cross-body stretch:</strong> Draw the affected arm across your chest and hold for 20 seconds.</li>
+        </ol>
+
+        <p>A warm shower before exercising helps. Stretch to the point of mild tension, never sharp pain.</p>
+
+        <h2>Medical Treatment</h2>
+
+        <p>Options include pain medicines, guided physiotherapy, a steroid injection into the joint and, for stubborn cases, manipulation or arthroscopic release.</p>
+
+
+        <div class="bg-red-50 p-6 rounded-lg my-8 border-l-4 border-red-600">
+          <h3 class="text-red-900 mt-0">See a Doctor If</h3>
+          <p>Pain follows a fall or injury, you cannot lift the arm at all, the shoulder is red or hot, or you have a fever.</p>
+        </div>
+
+        <p>Early diagnosis helps rule out other problems such as a rotator cuff tear and can shorten recovery.</p>
+      </div>
+    `
+  },
+  {
+    id: 'elderly-hip-fracture-care',
+    seoTitle: 'Hip Fracture in the Elderly',
+    title: 'Fractures in the Elderly: Why Early Treatment of a Hip Fracture Matters',
+    excerpt: 'A simple fall can break a hip in older adults. Learn the signs, why prompt surgery is often advised and how families can support recovery.',
+    category: 'Surgery',
+    readTime: '6 min read',
+    publishDate: '2026-12-03',
+    image: '/images/blog/elderly-hip-fracture-care.webp',
+    author: 'Dr. Gaurav Saini',
+    imageWidth: 640,
+    imageHeight: 419,
+    content: `
+      <div class="prose max-w-none">
+        <p>Weak bones mean that even a minor fall at home can cause a fracture in an older person. The hip, wrist, shoulder and spine are most often affected. A hip fracture needs urgent attention.</p>
+
+        <h2>Signs of a Hip Fracture</h2>
+
+        <ul>
+          <li><strong>Severe pain:</strong> In the hip or groin after a fall.</li>
+          <li><strong>Unable to stand:</strong> The person cannot bear weight on the leg.</li>
+          <li><strong>Changed leg position:</strong> The leg may look shorter or turned outward.</li>
+          <li><strong>Bruising and swelling:</strong> Around the hip area.</li>
+        </ul>
+
+
+        <div class="bg-red-50 p-6 rounded-lg my-8 border-l-4 border-red-600">
+          <h3 class="text-red-900 mt-0">What to Do Immediately</h3>
+          <p>Do not make the person stand or walk, and do not massage the area. Keep them warm and still, and arrange an ambulance or take them to hospital.</p>
+        </div>
+
+        <h2>Why Early Surgery Is Often Advised</h2>
+
+        <p>Long periods in bed can lead to bed sores, chest infection, blood clots and muscle loss. When the person is medically fit, early surgery, commonly within a day or two, allows them to sit up and move sooner.</p>
+
+        <h2>Treatment Options</h2>
+
+        <ul>
+          <li><strong>Fixation:</strong> Screws, plates or a nail hold the broken bone while it heals.</li>
+          <li><strong>Partial or total hip replacement:</strong> Often chosen when the neck of the thigh bone is badly displaced.</li>
+        </ul>
+
+        <h2>Helping Recovery at Home</h2>
+
+        <ol>
+          <li>Encourage the physiotherapy exercises every day.</li>
+          <li>Serve protein and calcium-rich meals.</li>
+          <li>Remove loose rugs, add night lights and fit bathroom grab bars.</li>
+          <li>Treat the underlying osteoporosis to prevent another fracture.</li>
+        </ol>
+
+        <p>With timely treatment and family support, many older patients return to walking and daily activities.</p>
+      </div>
+    `
+  },
+  {
+    id: 'osteoporosis-bone-health-prevention',
+    seoTitle: 'Osteoporosis: Tests, Diet, Prevention',
+    title: 'Osteoporosis: Bone Density Tests, Diet and Fracture Prevention',
+    excerpt: 'Osteoporosis weakens bones silently until one breaks. Find out who should be tested and what you can do to keep your bones strong.',
+    category: 'Education',
+    readTime: '6 min read',
+    publishDate: '2026-12-04',
+    image: '/images/blog/osteoporosis-bone-health-prevention.webp',
+    author: 'Dr. Gaurav Saini',
+    imageWidth: 640,
+    imageHeight: 419,
+    content: `
+      <div class="prose max-w-none">
+        <p>Osteoporosis means the bones have become thin and fragile. It usually causes no pain until a fracture happens, which is why testing and prevention matter.</p>
+
+        <h2>Who Is at Higher Risk?</h2>
+
+        <ul>
+          <li><strong>Women after menopause:</strong> Falling oestrogen speeds up bone loss.</li>
+          <li><strong>Older adults:</strong> Especially women over 65 and men over 70.</li>
+          <li><strong>Certain medicines and illnesses:</strong> Long-term steroids, thyroid, kidney or inflammatory conditions.</li>
+          <li><strong>Lifestyle:</strong> Smoking, heavy drinking, inactivity and low body weight.</li>
+        </ul>
+
+        <h2>Bone Density Test</h2>
+
+        <p>A DEXA scan is a quick, painless test that measures bone strength. Your doctor may also check vitamin D and calcium levels.</p>
+
+        <h2>Food for Strong Bones</h2>
+
+        <ul>
+          <li><strong>Calcium:</strong> Milk, curd, paneer, ragi, sesame seeds and green leafy vegetables.</li>
+          <li><strong>Vitamin D:</strong> Safe sunlight, fortified foods and supplements if prescribed.</li>
+          <li><strong>Protein:</strong> Pulses, soya, eggs, fish, dairy and nuts.</li>
+        </ul>
+
+        <h2>Prevent Fractures</h2>
+
+        <ol>
+          <li>Walk, climb stairs and do light strength training regularly.</li>
+          <li>Practise balance exercises to reduce falls.</li>
+          <li>Avoid smoking and limit alcohol.</li>
+          <li>Make your home safe with good lighting and non-slip floors.</li>
+          <li>Take bone medicines exactly as prescribed.</li>
+        </ol>
+
+
+        <div class="bg-blue-50 p-6 rounded-lg my-8 border-l-4 border-blue-600">
+          <h3 class="text-blue-900 mt-0">Expert Tip</h3>
+          <p class="mb-0 text-blue-800 italic">"Do not wait for a fracture to think about your bones. A simple test can guide timely treatment." — Dr. Gaurav Saini</p>
+        </div>
+
+        <p>If you are in a high-risk group or have broken a bone after a minor fall, ask your orthopedic doctor about a bone health check.</p>
+      </div>
+    `
   }
 ]
